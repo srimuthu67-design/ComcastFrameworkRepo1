@@ -1,0 +1,69 @@
+WebDriverWait wait= new WebDriverWait(driver, Duration.ofSecond(10);
+wait.until(ExpectedConditions.condition(Webelement));
+
+driver.manage.timeouts.implicitlyWait(Duration.ofSeconds(10);
+
+Select select=new Select(dropdown WebElement);
+
+Actions action=new Actions(driver);
+
+WebDriver driver=new Web Driver();
+driver.manage.window.maximize();
+driver.get("www.facebook.com")
+
+TakesScreenshot ts=(TakesScreenshot) driver;
+
+Fie source=ts.getScreenshotAs(OutputType.FILE);
+
+File dest=new File("File path");
+
+FileHandler.copy(source,dest);
+
+
+
+JavaScriptExecutor js=(JavaScriptExecutor) driver;
+
+js.execute(WebElement.click(););
+parent/child/child
+//tagname[@attribute='value']
+
+
+
+FileInputStream f1=new FileInputStream("file path");
+
+Properties p1=new Properties();
+
+p1.load();
+
+p1.getProperty("key");
+
+
+FileInputStream f1=new FileInputStream("file path");
+
+Workbook wb=new WorkbookFactory(f1);
+
+Sheet sh=wb.getSheet("Sheetname");
+
+Rows row=sh.getRow(row index);
+
+Cell cell=row.getCell(column_index);
+
+cell.getStringCellValue();
+
+
+To Work
+Fluent Wait Syntax
+ShadowRoot element
+SDLC
+Difference between Text case and test scenario
+Severity and priority combinations example
+Difference between manual and automation
+TestPlan and entry exit criteria
+Convert testcase to script using ddt and generic utility
+
+/
+
+
+
+
+
